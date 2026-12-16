@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: notes-config
+  namespace: notes-app
+  labels:
+    app: notes-app
+data:
+  REDIS_URL: "redis://notes-redis:6379/0"
+  CACHE_TTL_SECONDS: "30"
